@@ -68,13 +68,6 @@ Observed with firmware 1.13 and BlueZ 5.87.
 - **Timing:** connecting takes 3–5 s. The scale answers slowly while it is measuring, so requests time out after 30 s.
 - **Display:** "USE APP" means not set up yet, "PAir" asks for SET, "APP" means connected but nobody logged in, "U: -" means the weighing couldn't be assigned to a user. Menu and factory reset are described in the [BF 500 manual](https://res.cloudinary.com/beurer/image/upload/v1784729176/stibo-live/76011_BF500_2026-07-16_08_IM1_BEU.pdf).
 
-## Open questions
-
-- Whether the bond survives a restart of `bluetoothd` or a reboot.
-- Body fat has failed ("bf --") in every test so far, even barefoot.
-- What the scale's vendor-specific characteristics `FFF0`, `FFF2`, `FFF3`, `FFF5` and `FFF7` do.
-- Whether a weighing that couldn't be assigned ("U: -") is announced.
-
 ## Development
 
 ```sh
